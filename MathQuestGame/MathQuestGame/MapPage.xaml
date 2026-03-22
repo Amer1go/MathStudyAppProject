@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MathQuestGame.MapPage"
+             BackgroundColor="Transparent"
+             Title="Шлях Героя">
+
+    <Grid>
+
+        <Image Source="math_river_map.jpg" 
+               Aspect="AspectFill" 
+               VerticalOptions="FillAndExpand" 
+               HorizontalOptions="FillAndExpand"/>
+
+        <ScrollView>
+            <VerticalStackLayout Spacing="30" Padding="20, 100" HorizontalOptions="Center">
+
+                <Grid x:Name="ContainerLevel5" TranslationX="0" Opacity="0.5" HorizontalOptions="Center" RowSpacing="5">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <HorizontalStackLayout Grid.Row="0" HorizontalOptions="Center" Spacing="0">
+                        <Label x:Name="Star1Level5" Text="☆" FontSize="28" TextColor="#CCCCCC" TranslationY="12" TranslationX="8" Rotation="-15" />
+                        <Label x:Name="Star2Level5" Text="☆" FontSize="36" TextColor="#CCCCCC" TranslationY="-4" />
+                        <Label x:Name="Star3Level5" Text="☆" FontSize="28" TextColor="#CCCCCC" TranslationY="12" TranslationX="-8" Rotation="15" />
+                    </HorizontalStackLayout>
+                    <Button x:Name="BtnLevel5" Grid.Row="1" Text="5" Clicked="OnLevelClicked" IsEnabled="False"
+                            FontSize="32" FontAttributes="Bold" BackgroundColor="#E0E0E0" TextColor="#A0A0A0"
+                            CornerRadius="40" WidthRequest="80" HeightRequest="80"/>
+                </Grid>
+
+                <Grid x:Name="ContainerLevel4" TranslationX="70" Opacity="0.5" HorizontalOptions="Center" RowSpacing="5">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <HorizontalStackLayout Grid.Row="0" HorizontalOptions="Center" Spacing="0">
+                        <Label x:Name="Star1Level4" Text="☆" FontSize="28" TextColor="#CCCCCC" TranslationY="12" TranslationX="8" Rotation="-15" />
+                        <Label x:Name="Star2Level4" Text="☆" FontSize="36" TextColor="#CCCCCC" TranslationY="-4" />
+                        <Label x:Name="Star3Level4" Text="☆" FontSize="28" TextColor="#CCCCCC" TranslationY="12" TranslationX="-8" Rotation="15" />
+                    </HorizontalStackLayout>
+                    <Button x:Name="BtnLevel4" Grid.Row="1" Text="4" Clicked="OnLevelClicked" IsEnabled="False"
+                            FontSize="32" FontAttributes="Bold" BackgroundColor="#E0E0E0" TextColor="#A0A0A0" CornerRadius="40" WidthRequest="80" HeightRequest="80"/>
+                </Grid>
+
+                <Grid x:Name="ContainerLevel3" TranslationX="-70" Opacity="0.5" HorizontalOptions="Center" RowSpacing="5">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <HorizontalStackLayout Grid.Row="0" HorizontalOptions="Center" Spacing="0">
+                        <Label x:Name="Star1Level3" Text="☆" FontSize="28" TextColor="#CCCCCC" TranslationY="12" TranslationX="8" Rotation="-15" />
+                        <Label x:Name="Star2Level3" Text="☆" FontSize="36" TextColor="#CCCCCC" TranslationY="-4" />
+                        <Label x:Name="Star3Level3" Text="☆" FontSize="28" TextColor="#CCCCCC" TranslationY="12" TranslationX="-8" Rotation="15" />
+                    </HorizontalStackLayout>
+                    <Button x:Name="BtnLevel3" Grid.Row="1" Text="3" Clicked="OnLevelClicked" IsEnabled="False"
+                            FontSize="32" FontAttributes="Bold" BackgroundColor="#E0E0E0" TextColor="#A0A0A0" CornerRadius="40" WidthRequest="80" HeightRequest="80"/>
+                </Grid>
+
+                <Grid x:Name="ContainerLevel2" TranslationX="50" Opacity="0.5" HorizontalOptions="Center" RowSpacing="5">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <HorizontalStackLayout Grid.Row="0" HorizontalOptions="Center" Spacing="0">
+                        <Label x:Name="Star1Level2" Text="☆" FontSize="28" TextColor="#CCCCCC" TranslationY="12" TranslationX="8" Rotation="-15" />
+                        <Label x:Name="Star2Level2" Text="☆" FontSize="36" TextColor="#CCCCCC" TranslationY="-4" />
+                        <Label x:Name="Star3Level2" Text="☆" FontSize="28" TextColor="#CCCCCC" TranslationY="12" TranslationX="-8" Rotation="15" />
+                    </HorizontalStackLayout>
+                    <Button x:Name="BtnLevel2" Grid.Row="1" Text="2" Clicked="OnLevelClicked" IsEnabled="False"
+                            FontSize="32" FontAttributes="Bold" BackgroundColor="#E0E0E0" TextColor="#A0A0A0" CornerRadius="40" WidthRequest="80" HeightRequest="80"/>
+                </Grid>
+
+                <Grid x:Name="ContainerLevel1" TranslationX="-20" Opacity="1.0" HorizontalOptions="Center" RowSpacing="5">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+                    <HorizontalStackLayout Grid.Row="0" HorizontalOptions="Center" Spacing="0">
+                        <Label x:Name="Star1Level1" Text="☆" FontSize="28" TextColor="#CCCCCC" TranslationY="12" TranslationX="8" Rotation="-15" />
+                        <Label x:Name="Star2Level1" Text="☆" FontSize="36" TextColor="#CCCCCC" TranslationY="-4" />
+                        <Label x:Name="Star3Level1" Text="☆" FontSize="28" TextColor="#CCCCCC" TranslationY="12" TranslationX="-8" Rotation="15" />
+                    </HorizontalStackLayout>
+                    <Button x:Name="BtnLevel1" Grid.Row="1" Text="1" Clicked="OnLevelClicked" IsEnabled="True"
+                            FontSize="32" FontAttributes="Bold" BackgroundColor="#CE82FF" TextColor="White" CornerRadius="40" WidthRequest="80" HeightRequest="80"/>
+                </Grid>
+
+            </VerticalStackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>

@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\Projects\\MathQuestGame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A7BD16AC-8826-052C-D6ED-4AA7A3D6C16F}|MathQuestGame\\MathQuestGame.csproj|g:\\projects\\mathquestgame\\mathquestgame\\mappage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A7BD16AC-8826-052C-D6ED-4AA7A3D6C16F}|MathQuestGame\\MathQuestGame.csproj|solutionrelative:mathquestgame\\mappage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7BD16AC-8826-052C-D6ED-4AA7A3D6C16F}|MathQuestGame\\MathQuestGame.csproj|g:\\projects\\mathquestgame\\mathquestgame\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7BD16AC-8826-052C-D6ED-4AA7A3D6C16F}|MathQuestGame\\MathQuestGame.csproj|solutionrelative:mathquestgame\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7BD16AC-8826-052C-D6ED-4AA7A3D6C16F}|MathQuestGame\\MathQuestGame.csproj|g:\\projects\\mathquestgame\\mathquestgame\\gamepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7BD16AC-8826-052C-D6ED-4AA7A3D6C16F}|MathQuestGame\\MathQuestGame.csproj|solutionrelative:mathquestgame\\gamepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7BD16AC-8826-052C-D6ED-4AA7A3D6C16F}|MathQuestGame\\MathQuestGame.csproj|g:\\projects\\mathquestgame\\mathquestgame\\mappage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7BD16AC-8826-052C-D6ED-4AA7A3D6C16F}|MathQuestGame\\MathQuestGame.csproj|solutionrelative:mathquestgame\\mappage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7BD16AC-8826-052C-D6ED-4AA7A3D6C16F}|MathQuestGame\\MathQuestGame.csproj|g:\\projects\\mathquestgame\\mathquestgame\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7BD16AC-8826-052C-D6ED-4AA7A3D6C16F}|MathQuestGame\\MathQuestGame.csproj|solutionrelative:mathquestgame\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7BD16AC-8826-052C-D6ED-4AA7A3D6C16F}|MathQuestGame\\MathQuestGame.csproj|g:\\projects\\mathquestgame\\mathquestgame\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A7BD16AC-8826-052C-D6ED-4AA7A3D6C16F}|MathQuestGame\\MathQuestGame.csproj|solutionrelative:mathquestgame\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7BD16AC-8826-052C-D6ED-4AA7A3D6C16F}|MathQuestGame\\MathQuestGame.csproj|g:\\projects\\mathquestgame\\mathquestgame\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7BD16AC-8826-052C-D6ED-4AA7A3D6C16F}|MathQuestGame\\MathQuestGame.csproj|solutionrelative:mathquestgame\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7BD16AC-8826-052C-D6ED-4AA7A3D6C16F}|MathQuestGame\\MathQuestGame.csproj|g:\\projects\\mathquestgame\\mathquestgame\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A7BD16AC-8826-052C-D6ED-4AA7A3D6C16F}|MathQuestGame\\MathQuestGame.csproj|solutionrelative:mathquestgame\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7BD16AC-8826-052C-D6ED-4AA7A3D6C16F}|MathQuestGame\\MathQuestGame.csproj|g:\\projects\\mathquestgame\\mathquestgame\\gamepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A7BD16AC-8826-052C-D6ED-4AA7A3D6C16F}|MathQuestGame\\MathQuestGame.csproj|solutionrelative:mathquestgame\\gamepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "G:\\Projects\\MathQuestGame\\MathQuestGame\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "MathQuestGame\\LoginPage.xaml.cs",
+              "ToolTip": "G:\\Projects\\MathQuestGame\\MathQuestGame\\LoginPage.xaml.cs",
+              "RelativeToolTip": "MathQuestGame\\LoginPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T01:19:36.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GamePage.xaml.cs",
+              "DocumentMoniker": "G:\\Projects\\MathQuestGame\\MathQuestGame\\GamePage.xaml.cs",
+              "RelativeDocumentMoniker": "MathQuestGame\\GamePage.xaml.cs",
+              "ToolTip": "G:\\Projects\\MathQuestGame\\MathQuestGame\\GamePage.xaml.cs",
+              "RelativeToolTip": "MathQuestGame\\GamePage.xaml.cs",
+              "ViewState": "AgIAALYAAAAAAAAAAAAuwMYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T08:44:56.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MapPage.xaml.cs",
+              "DocumentMoniker": "G:\\Projects\\MathQuestGame\\MathQuestGame\\MapPage.xaml.cs",
+              "RelativeDocumentMoniker": "MathQuestGame\\MapPage.xaml.cs",
+              "ToolTip": "G:\\Projects\\MathQuestGame\\MathQuestGame\\MapPage.xaml.cs",
+              "RelativeToolTip": "MathQuestGame\\MapPage.xaml.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAUwF0AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T13:45:47.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "G:\\Projects\\MathQuestGame\\MathQuestGame\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MathQuestGame\\MainPage.xaml.cs",
+              "ToolTip": "G:\\Projects\\MathQuestGame\\MathQuestGame\\MainPage.xaml.cs",
+              "RelativeToolTip": "MathQuestGame\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T08:26:40.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "G:\\Projects\\MathQuestGame\\MathQuestGame\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "MathQuestGame\\LoginPage.xaml",
+              "ToolTip": "G:\\Projects\\MathQuestGame\\MathQuestGame\\LoginPage.xaml",
+              "RelativeToolTip": "MathQuestGame\\LoginPage.xaml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-22T01:19:28.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MapPage.xaml",
+              "DocumentMoniker": "G:\\Projects\\MathQuestGame\\MathQuestGame\\MapPage.xaml",
+              "RelativeDocumentMoniker": "MathQuestGame\\MapPage.xaml",
+              "ToolTip": "G:\\Projects\\MathQuestGame\\MathQuestGame\\MapPage.xaml",
+              "RelativeToolTip": "MathQuestGame\\MapPage.xaml",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAAAFsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-21T13:42:21.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "G:\\Projects\\MathQuestGame\\MathQuestGame\\App.xaml.cs",
+              "RelativeDocumentMoniker": "MathQuestGame\\App.xaml.cs",
+              "ToolTip": "G:\\Projects\\MathQuestGame\\MathQuestGame\\App.xaml.cs",
+              "RelativeToolTip": "MathQuestGame\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T01:19:57.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GamePage.xaml",
+              "DocumentMoniker": "G:\\Projects\\MathQuestGame\\MathQuestGame\\GamePage.xaml",
+              "RelativeDocumentMoniker": "MathQuestGame\\GamePage.xaml",
+              "ToolTip": "G:\\Projects\\MathQuestGame\\MathQuestGame\\GamePage.xaml",
+              "RelativeToolTip": "MathQuestGame\\GamePage.xaml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAC8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-20T08:44:19.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "G:\\Projects\\MathQuestGame\\MathQuestGame\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MathQuestGame\\MainPage.xaml",
+              "ToolTip": "G:\\Projects\\MathQuestGame\\MathQuestGame\\MainPage.xaml",
+              "RelativeToolTip": "MathQuestGame\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-20T08:22:58.498Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

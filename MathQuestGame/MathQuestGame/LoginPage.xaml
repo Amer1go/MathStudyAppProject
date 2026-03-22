@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MathQuestGame.LoginPage"
+             BackgroundColor="#1CB0F6"
+             Title="Вхід у гру">
+
+    <VerticalStackLayout Spacing="20" Padding="30, 50" VerticalOptions="Center">
+
+        <Label Text="Math Quest" 
+               FontSize="48" 
+               FontAttributes="Bold" 
+               TextColor="White" 
+               HorizontalOptions="Center" 
+               Margin="0,0,0,30"/>
+
+        <Frame BackgroundColor="White" CornerRadius="15" Padding="0" HasShadow="False">
+            <Entry x:Name="UsernameEntry" 
+                   Placeholder="Твій нікнейм" 
+                   TextColor="Black"
+                   FontSize="18"
+                   Margin="15,5" 
+                   ClearButtonVisibility="WhileEditing" />
+        </Frame>
+
+        <Frame BackgroundColor="White" CornerRadius="15" Padding="0" HasShadow="False">
+            <Entry x:Name="PasswordEntry" 
+                   Placeholder="Пароль" 
+                   IsPassword="True"
+                   TextColor="Black"
+                   FontSize="18"
+                   Margin="15,5" 
+                   ClearButtonVisibility="WhileEditing" />
+        </Frame>
+
+        <Button Text="УВІЙТИ" 
+                Clicked="OnLoginClicked"
+                FontSize="20" 
+                FontAttributes="Bold" 
+                TextColor="White" 
+                BackgroundColor="#58CC02" 
+                CornerRadius="25" 
+                HeightRequest="60" 
+                Margin="0,20,0,0"/>
+
+        <Button Text="СТВОРИТИ АКАУНТ" 
+                Clicked="OnRegisterClicked"
+                FontSize="18" 
+                FontAttributes="Bold" 
+                TextColor="#1CB0F6" 
+                BackgroundColor="White" 
+                CornerRadius="25" 
+                HeightRequest="60" />
+
+    </VerticalStackLayout>
+</ContentPage>

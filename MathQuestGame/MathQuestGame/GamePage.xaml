@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MathQuestGame.GamePage"
+             BackgroundColor="#FFFFFF"
+             Title="Рівень">
+
+    <Grid RowDefinitions="Auto, *, Auto" Padding="20">
+
+        <Grid Grid.Row="0" ColumnDefinitions="Auto, *, Auto">
+            <HorizontalStackLayout Grid.Column="0" Spacing="5" VerticalOptions="Center">
+                <Label Text="❤️" FontSize="24" />
+                <Label x:Name="HeartsLabel" Text="5" FontSize="24" FontAttributes="Bold" TextColor="#FF4B4B" />
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout Grid.Column="1" Spacing="5" HorizontalOptions="Center" VerticalOptions="Center">
+                <Label Text="⏱" FontSize="24" />
+                <Label x:Name="TimerLabel" Text="30" FontSize="24" FontAttributes="Bold" TextColor="#FFAA00" />
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout Grid.Column="2" Spacing="5" VerticalOptions="Center">
+                <Label Text="⭐" FontSize="24" />
+                <Label x:Name="ProgressLabel" Text="0/0" FontSize="24" FontAttributes="Bold" TextColor="#FFC107" />
+            </HorizontalStackLayout>
+        </Grid>
+
+        <VerticalStackLayout Grid.Row="1" VerticalOptions="Center" Spacing="20">
+            <Label Text="Розв'яжи рівняння:" 
+                   FontSize="22" 
+                   TextColor="#777777" 
+                   HorizontalOptions="Center" />
+
+            <Label x:Name="TaskLabel" 
+                   Text="Завантаження..." 
+                   FontSize="48" 
+                   FontAttributes="Bold" 
+                   TextColor="#4B4B4B" 
+                   HorizontalOptions="Center" />
+        </VerticalStackLayout>
+
+        <Grid Grid.Row="2" RowDefinitions="Auto, Auto" ColumnDefinitions="*, *" RowSpacing="15" ColumnSpacing="15" Margin="0, 0, 0, 20">
+            <Button x:Name="Btn1" Grid.Row="0" Grid.Column="0" Clicked="OnAnswerClicked" FontSize="24" FontAttributes="Bold" TextColor="#1CB0F6" BackgroundColor="#FFFFFF" BorderColor="#E5E5E5" BorderWidth="2" CornerRadius="16" HeightRequest="70" />
+            <Button x:Name="Btn2" Grid.Row="0" Grid.Column="1" Clicked="OnAnswerClicked" FontSize="24" FontAttributes="Bold" TextColor="#1CB0F6" BackgroundColor="#FFFFFF" BorderColor="#E5E5E5" BorderWidth="2" CornerRadius="16" HeightRequest="70" />
+            <Button x:Name="Btn3" Grid.Row="1" Grid.Column="0" Clicked="OnAnswerClicked" FontSize="24" FontAttributes="Bold" TextColor="#1CB0F6" BackgroundColor="#FFFFFF" BorderColor="#E5E5E5" BorderWidth="2" CornerRadius="16" HeightRequest="70" />
+            <Button x:Name="Btn4" Grid.Row="1" Grid.Column="1" Clicked="OnAnswerClicked" FontSize="24" FontAttributes="Bold" TextColor="#1CB0F6" BackgroundColor="#FFFFFF" BorderColor="#E5E5E5" BorderWidth="2" CornerRadius="16" HeightRequest="70" />
+        </Grid>
+    </Grid>
+</ContentPage>
